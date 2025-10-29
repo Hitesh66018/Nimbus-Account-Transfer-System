@@ -1,0 +1,53 @@
+[
+    {
+      "_id": "671f1c91b8f9d234b4567890",
+      "name": "Nike Air Zoom Pegasus 40",
+      "brand": "Nike",
+      "category": { "main": "Footwear", "sub": "Running Shoes" },
+      "price": 119.99,
+      "currency": "USD",
+      "stock": 250,
+      "specifications": {
+        "gender": "Men",
+        "material": "Mesh",
+        "weight": "285g",
+        "cushioning": "Zoom Air",
+        "colorOptions": ["Black", "White", "Blue"]
+      },
+      "variants": [
+        {
+          "sku": "NAZP40-BLK-8",
+          "color": "Black",
+          "size": 8,
+          "stock": 40,
+          "images": ["https://via.placeholder.com/300x200?text=Nike+Black"]
+        },
+        {
+          "sku": "NAZP40-WHT-9",
+          "color": "White",
+          "size": 9,
+          "stock": 30,
+          "images": ["https://via.placeholder.com/300x200?text=Nike+White"]
+        }
+      ],
+      "reviews": [
+        {
+          "user_id": "671f1d23b8f9d234b4567891",
+          "name": "John Doe",
+          "rating": 5,
+          "comment": "Very comfortable and lightweight!",
+          "date": "2025-10-20T10:30:00Z"
+        },
+        {
+          "user_id": "671f1d45b8f9d234b4567892",
+          "name": "Emma Smith",
+          "rating": 4,
+          "comment": "Good running shoes but slightly tight fit.",
+          "date": "2025-10-22T14:15:00Z"
+        }
+      ],
+      "createdAt": "2025-10-18T09:00:00Z",
+      "updatedAt": "2025-10-25T12:00:00Z"
+    }
+  ]
+  
